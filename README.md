@@ -1,6 +1,6 @@
 # SZJ · Open Source Projects
 
-这里按主题整理 SZJ 的开源作品。每个项目拥有独立仓库、使用说明和更新记录。
+这里陈列 SZJ 的 Vibe Coding 开源作品。每个项目拥有独立仓库、使用说明和更新记录。
 
 ## Vibe Coding · 交互与视觉
 
@@ -12,13 +12,6 @@
 
 **技术** Three.js · MediaPipe · Vite  
 [查看代码与使用说明](https://github.com/hahashen567-lab/Merry-Christmas-SZJ#readme)
-
-## 科研与机器学习
-
-| 项目 | 仓库 |
-| --- | --- |
-| Hydrogen Storage ML Pipeline | [hydrogen-storage-ml-pipeline](https://github.com/hahashen567-lab/hydrogen-storage-ml-pipeline) |
-| Hydrogen Storage ML Report | [hydrogen-storage-ml-report](https://github.com/hahashen567-lab/hydrogen-storage-ml-report) |
 
 ## 项目维护方式
 
